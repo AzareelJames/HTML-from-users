@@ -1,0 +1,13 @@
+body {
+    background-color: rgb(162, 127, 0);
+}
+
+
+#loading {
+    user-select: none;
+}
+
+a {
+    font-size: 2em;
+    user-select: none;
+}
